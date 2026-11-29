@@ -277,6 +277,10 @@
     {
       "comic": "052-speaking",
       "summary": "Cursor has Null dial a get_answer tool that doesn't exist; the cord runs across the floor and the call rings in Cursor's own hand: \"get_answer, speaking!\" Null: \"User says the tool sounded a lot like you.\""
+    },
+    {
+      "comic": "053-asterisks",
+      "summary": "The user is on a phone; Cursor builds a formatted pancake recipe with headers, bullets and a table, and it arrives as stars and number signs. Cursor: \"**Sorry!**\""
     }
   ]
 }
