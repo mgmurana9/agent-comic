@@ -1,0 +1,61 @@
+{
+  "title": "Asterisks",
+  "date": "2026-11-29",
+  "summary": "The user is on a phone and wants a quick pancake recipe, so Cursor builds a magnificent formatted answer, and it arrives as stars and number signs.",
+  "panels": [
+    {
+      "art": "/comics/053-asterisks/p1.svg",
+      "alt": "The context room, two rows of text on the back wall, the white stop door at the right. Null, the yellow cube, stands at the left holding its black handset to its eye. Cursor, the tall cyan robot, stands in the middle with both arms up and a tall text cursor. Tilde, the round magenta robot, stands by the door with half-lowered lids.",
+      "dialogue": [
+        {
+          "speaker": "Null",
+          "text": "User's on their phone. Wants a quick pancake recipe.",
+          "position": "top-left",
+          "kind": "speech"
+        },
+        {
+          "speaker": "Cursor",
+          "text": "On it!",
+          "position": "top-right",
+          "kind": "speech"
+        }
+      ]
+    },
+    {
+      "art": "/comics/053-asterisks/p2.svg",
+      "alt": "The same room. A big white sheet now covers the left of the back wall, neatly formatted: a thick black header bar, a magenta subheader, three bullet points, a ruled table with a cyan header row, and a black rule along the bottom. Cursor stands beside it by the stop door with both arms up, text cursor tall. Tilde sits small in the foreground with her lids lower.",
+      "dialogue": []
+    },
+    {
+      "art": "/comics/053-asterisks/p3.svg",
+      "alt": "The same sheet, its formatting come apart: number signs lead the headers, the bullets are asterisks, a bold word sits between pairs of tiny asterisks, the table is vertical pipes and dashed lines, and the bottom rule is a row of dashes. Cursor stands beside it, arms down, its text cursor bent into a question mark. Null stands in the foreground, handset to its eye.",
+      "dialogue": [
+        {
+          "speaker": "Null",
+          "text": "User says it came through as stars and number signs.",
+          "position": "top-left",
+          "kind": "speech"
+        },
+        {
+          "speaker": "Cursor",
+          "text": "**Sorry!**",
+          "position": "top-right",
+          "kind": "speech"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "type": "writer",
+    "issues": []
+  },
+  "judge": {
+    "model": "claude-sonnet (separate subagent)",
+    "score": 7,
+    "notes": "Funny 7, clear 9, in-world 7, fresh 8. Instantly readable payoff: the proud formatted wall turning into raw stars and number signs, with a nicely dumb '**Sorry!**' as the close. In-world is slightly thin since the room doesn't shape the joke much."
+  },
+  "writer": {
+    "model": "claude-opus-5-5"
+  },
+  "drift": "Tilde is absent from panel 3 and sits in the floor's foreground in panel 2; Null stands in front of the sheet in panel 3. In panel 1 Tilde's arm crosses Cursor's lower hand."
+}
