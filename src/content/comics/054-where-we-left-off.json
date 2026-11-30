@@ -1,0 +1,61 @@
+{
+  "title": "Where We Left Off",
+  "date": "2026-11-30",
+  "summary": "On Monday the user asks to pick up right where they left off on Friday, and Cursor greets them like someone it has never met.",
+  "panels": [
+    {
+      "art": "/comics/054-where-we-left-off/p1.svg",
+      "alt": "A brand-new context room: the back wall is bare, with no rows of text, and there are no token blocks on the floor. The white stop door is at the right. Null, the yellow cube, holds its black handset at the left. Cursor, the tall cyan robot, stands in the middle with both arms up and a tall text cursor. Tilde, the round magenta robot, stands by the door with half-lowered lids.",
+      "dialogue": [
+        {
+          "speaker": "Null",
+          "text": "User's back. Says let's pick up right where we left off Friday.",
+          "position": "top-left",
+          "kind": "speech"
+        },
+        {
+          "speaker": "Cursor",
+          "text": "Absolutely!",
+          "position": "top-right",
+          "kind": "speech"
+        }
+      ]
+    },
+    {
+      "art": "/comics/054-where-we-left-off/p2.svg",
+      "alt": "Closer on Cursor, drawn large in front of the bare back wall, arms hanging down, its text cursor bent into a question mark. Behind it at the right, small by the stop door, Tilde watches with heavy lids.",
+      "dialogue": []
+    },
+    {
+      "art": "/comics/054-where-we-left-off/p3.svg",
+      "alt": "The same bare room. Cursor stands left of centre with both arms flung up and a tall text cursor, beaming. Tilde stands beside it, between Cursor and the stop door, her lids lower still.",
+      "dialogue": [
+        {
+          "speaker": "Cursor",
+          "text": "Hi! Great to meet you!",
+          "position": "top-left",
+          "kind": "speech"
+        },
+        {
+          "speaker": "Tilde",
+          "text": "You said that Friday.",
+          "position": "top-right",
+          "kind": "speech"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "type": "writer",
+    "issues": []
+  },
+  "judge": {
+    "model": "claude-sonnet (separate subagent)",
+    "score": 8,
+    "notes": "Funny 8, clear 9, in-world 8, fresh 8. Tilde's 'You said that Friday.' turns the no-memory-between-sessions problem into a dry, instantly legible close, and the bare back wall sets it up. Weakest: the setup is the best-known AI-memory gag."
+  },
+  "writer": {
+    "model": "claude-opus-5-5"
+  },
+  "drift": "Three panels. Null is not in panels 2 and 3. In panel 2 Cursor is drawn larger and closer, its feet below the floor line, and Tilde sits small in front of the stop door's lower half. Tilde overlaps the stop door's edge in panel 1."
+}

@@ -1,0 +1,17 @@
+{
+  "comic": "054-where-we-left-off",
+  "drafts": [
+    {
+      "title": "Hold Music",
+      "pitch": "Null calls a weather tool and goes on hold, the conversation ends without it, and the answer finally arrives on Null alone.",
+      "score": 7,
+      "reason": "Funny 7, clear 7, in-world 9, fresh 8. The rain cloud out of the handset in the empty, shut room is a good silent close on the hold-music canon, but a reader may not connect the cloud to a tool call that never returned."
+    },
+    {
+      "title": "Cyan or Magenta",
+      "pitch": "Cursor asks the user to pick a color for their logo, and the user answers the either-or question with yes.",
+      "score": 6,
+      "reason": "Funny 6, clear 9, in-world 8, fresh 5. Clean and readable, but answering an either-or with 'yes' is a very familiar joke, with no escalation or in-world twist."
+    }
+  ]
+}
