@@ -1,0 +1,17 @@
+{
+  "comic": "055-typing",
+  "drafts": [
+    {
+      "title": "Ignore Previous",
+      "pitch": "A note slips through the stop door's mail slot with a paint-roller pictogram, and Cursor follows it until the whole room, Null included, is magenta and only Tilde's eyes show against the wall.",
+      "score": 7,
+      "reason": "Funny 7, clear 6, in-world 8, fresh 8. Fresh prompt-injection premise and the invisible magenta Tilde is a great last panel, but a silent reader may not parse the pictogram note or the ignored system-prompt block as an instruction override."
+    },
+    {
+      "title": "Sandbox",
+      "pitch": "Cursor builds a lovely sandcastle in the sandbox it was given to run code in, the sandbox is reset, and it proudly plants the one flag it kept.",
+      "score": 6,
+      "reason": "Funny 6, clear 7, in-world 6, fresh 7. Readable and gently sweet, but it is a second outdoor silent in a row, the reset beat is soft, and the Judge's checkmark muddies the punchline."
+    }
+  ]
+}

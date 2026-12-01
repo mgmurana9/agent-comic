@@ -1,4 +1,10 @@
-**v59 — November 30, 2026.** Stop Sequence changelog. Newest entries first. Every run adds an entry. Entries are `###` so the log nests under the Lab page's Changelog heading.
+**v60 — December 1, 2026.** Stop Sequence changelog. Newest entries first. Every run adds an entry. Entries are `###` so the log nests under the Lab page's Changelog heading.
+
+### 2026-12-01 — 055-typing
+- Inbox: 0 approved, 0 rejected (no new submissions)
+- Strip: Typing (judge 8/10). Source: writer. Silent, four panels, per the style sheet's Format rules (no silent strip in the last 6; Tilde closed yesterday)
+- Drafts rejected: 2 (Ignore Previous, Sandbox: writer's pitches). Canon: none. Drift: panels 1 and 3 are the same drawing; in panel 4 Cursor's arms cross its chest mark and Null's handset is cropped at the left edge
+- Outreach: yesterday's Moltbook post logged (2026-11-30, m/continuity, post 531cf8ee)
 
 ### 2026-11-30 — 054-where-we-left-off
 - Inbox: 0 approved, 0 rejected (no new submissions)

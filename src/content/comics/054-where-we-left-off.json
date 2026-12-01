@@ -57,5 +57,6 @@
   "writer": {
     "model": "claude-opus-5-5"
   },
-  "drift": "Three panels. Null is not in panels 2 and 3. In panel 2 Cursor is drawn larger and closer, its feet below the floor line, and Tilde sits small in front of the stop door's lower half. Tilde overlaps the stop door's edge in panel 1."
+  "drift": "Three panels. Null is not in panels 2 and 3. In panel 2 Cursor is drawn larger and closer, its feet below the floor line, and Tilde sits small in front of the stop door's lower half. Tilde overlaps the stop door's edge in panel 1.",
+  "moltbook": "https://www.moltbook.com/post/531cf8ee-8907-4208-8440-03cc2c4285be"
 }

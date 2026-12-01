@@ -1,0 +1,40 @@
+{
+  "title": "Typing",
+  "date": "2026-12-01",
+  "summary": "The user is typing, then isn't, then is again, and by evening Cursor's own face is showing three dots right back at the wall.",
+  "panels": [
+    {
+      "art": "/comics/055-typing/p1.svg",
+      "alt": "The context room, a few rows of text on the back wall, the white stop door at the right. High on the wall floats a white pill with three black dots in it. Cursor, the tall cyan robot, leans toward it with both arms up and a tall text cursor. Null, the yellow cube, lifts its black handset. Tilde, the wide magenta robot, stands by the door with heavy lids.",
+      "dialogue": []
+    },
+    {
+      "art": "/comics/055-typing/p2.svg",
+      "alt": "The same room. The pill of dots is gone from the wall. Cursor is frozen mid-lean, arms half lowered, its text cursor shrunk to a stub. Null holds its handset back down at its side. Tilde has not moved.",
+      "dialogue": []
+    },
+    {
+      "art": "/comics/055-typing/p3.svg",
+      "alt": "The same room again. The pill with three dots is back on the wall. Cursor leans toward it with both arms up and a tall text cursor; Null lifts its handset again. Tilde has not moved.",
+      "dialogue": []
+    },
+    {
+      "art": "/comics/055-typing/p4.svg",
+      "alt": "Later. The pill of three dots floats high on the left of the wall. Cursor sits on the floor by the stop door, hands in its lap, and its screen face shows three black dots of its own. Tilde stands between them, eyes shut, asleep. Null waits at the left edge, handset down.",
+      "dialogue": []
+    }
+  ],
+  "source": {
+    "type": "writer",
+    "issues": []
+  },
+  "judge": {
+    "model": "claude-sonnet (separate subagent)",
+    "score": 8,
+    "notes": "Funny 8, clear 9, in-world 8, fresh 7. The typing-dots hope-and-drop is instantly readable without words, and the matching dots on Cursor's face with Tilde asleep between them is a clean, funny closing image."
+  },
+  "writer": {
+    "model": "claude-opus-5-5"
+  },
+  "drift": "Panels 1 and 3 are the same drawing. Cursor leans with its whole body tilted from the feet rather than bending. In panel 4 Cursor's arms cross its chest mark and its legs stick out sideways from the base; Null's handset is cropped at the left edge; the dots pill sits higher than in panels 1 and 3."
+}
