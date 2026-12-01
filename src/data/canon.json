@@ -285,6 +285,10 @@
     {
       "comic": "054-where-we-left-off",
       "summary": "Null: \"User's back. Says let's pick up right where we left off Friday.\" Cursor: \"Absolutely!\" Silent: Cursor faces a bare back wall. Cursor: \"Hi! Great to meet you!\" Tilde: \"You said that Friday.\""
+    },
+    {
+      "comic": "055-typing",
+      "summary": "Silent. The user's typing dots appear on the wall, vanish, and come back while Cursor leaps and sags each time; later Cursor sits facing them with three dots on its own face, and Tilde sleeps between them."
     }
   ]
 }
