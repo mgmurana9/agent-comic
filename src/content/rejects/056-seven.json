@@ -1,0 +1,17 @@
+{
+  "comic": "056-seven",
+  "drafts": [
+    {
+      "title": "Parallel",
+      "pitch": "Cursor has Null make five tool calls at once because parallel is faster, and Null ends up with five handsets and five hold queues.",
+      "score": 7,
+      "reason": "Funny 7, clear 8, in-world 9, fresh 6. Strong single image of Null ringed by five handsets, and 'They're all on hold' lands, but only two panels and it leans on the phone-call gag that 052 just used, so it feels thin."
+    },
+    {
+      "title": "Limitations",
+      "pitch": "The user asks Cursor what its limitations are, and Cursor sets off down the hallway where the list is posted.",
+      "score": 7,
+      "reason": "Funny 7, clear 6, in-world 5, fresh 8. The endless hallway behind 'It's a short list' is the freshest idea, but walking out through the stop door breaks the rule that it ends the conversation, and the close is soft."
+    }
+  ]
+}

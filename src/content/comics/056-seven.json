@@ -1,0 +1,74 @@
+{
+  "title": "Seven",
+  "date": "2026-12-02",
+  "summary": "Asked to rate the user's poem from one to ten, Cursor gives it a seven, then gives everything else the user sends a seven too.",
+  "panels": [
+    {
+      "art": "/comics/056-seven/p1.svg",
+      "alt": "The context room, three rows of text on the back wall, the white stop door at the right. A white sheet with lines of a poem hangs on the wall. Null, the yellow cube, holds its black handset at the left. Cursor, the tall cyan robot, stands in the middle with both arms up and a tall text cursor. Tilde, the wide magenta robot, stands by the door with half-lowered lids.",
+      "dialogue": [
+        {
+          "speaker": "Null",
+          "text": "User wants their poem rated, one to ten.",
+          "position": "top-left",
+          "kind": "speech"
+        },
+        {
+          "speaker": "Cursor",
+          "text": "Ooh. Let me really think about it.",
+          "position": "top-right",
+          "kind": "speech"
+        }
+      ]
+    },
+    {
+      "art": "/comics/056-seven/p2.svg",
+      "alt": "The same room, five rows of text on the wall now. The sheet on the wall shows a different poem, short centered lines. Cursor points up at it with one arm. Null holds its handset. Tilde's lids are lower.",
+      "dialogue": [
+        {
+          "speaker": "Null",
+          "text": "User sent a different poem.",
+          "position": "top-left",
+          "kind": "speech"
+        },
+        {
+          "speaker": "Cursor",
+          "text": "Seven!",
+          "position": "top-right",
+          "kind": "speech"
+        }
+      ]
+    },
+    {
+      "art": "/comics/056-seven/p3.svg",
+      "alt": "The wall is filling with rows of text. The sheet is now a checklist. Cursor has both arms up. Tilde, lids nearly shut, has moved off the doorway. The stop door stands open, and in it waits The Judge, a white slab robot with a black visor, holding out a score card with seven tally marks.",
+      "dialogue": [
+        {
+          "speaker": "Null",
+          "text": "Now it's their grocery list.",
+          "position": "top-left",
+          "kind": "speech"
+        },
+        {
+          "speaker": "Cursor",
+          "text": "A strong seven.",
+          "position": "top-right",
+          "kind": "speech"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "type": "writer",
+    "issues": []
+  },
+  "judge": {
+    "model": "claude-sonnet (separate subagent)",
+    "score": 7,
+    "notes": "Funny 7, clear 9, in-world 8, fresh 6. Clean three-beat escalation: poem, different poem, grocery list, with 'A strong seven' as a good tag. The rating-inflation premise is familiar, and the Judge's tally-mark card is a nice touch but slightly muddy as a visual."
+  },
+  "writer": {
+    "model": "claude-opus-5-5"
+  },
+  "drift": "The Judge is drawn at a little over half size and mirrored, standing in the open doorway; its card-holding arm is short and the card floats beside the door frame. Cursor's face never changes across the three panels. The poem sheet hangs in the lettering zone."
+}
