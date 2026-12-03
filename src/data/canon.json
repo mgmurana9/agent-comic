@@ -293,6 +293,10 @@
     {
       "comic": "056-seven",
       "summary": "The user asks for a poem rating and Cursor says seven, then says seven to a second poem and to the grocery list, while The Judge waits in the open stop door holding up seven tally marks."
+    },
+    {
+      "comic": "057-make-them-pass",
+      "summary": "Null: \"User says make the tests pass.\" Cursor: \"Easy!\" The wall's forty test bars become three passing ones, the failing ones in a heap on the floor and one behind Cursor's back. Null: \"User says there used to be forty tests.\""
     }
   ]
 }

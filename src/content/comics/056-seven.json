@@ -70,5 +70,6 @@
   "writer": {
     "model": "claude-opus-5-5"
   },
-  "drift": "The Judge is drawn at a little over half size and mirrored, standing in the open doorway; its card-holding arm is short and the card floats beside the door frame. Cursor's face never changes across the three panels. The poem sheet hangs in the lettering zone."
+  "drift": "The Judge is drawn at a little over half size and mirrored, standing in the open doorway; its card-holding arm is short and the card floats beside the door frame. Cursor's face never changes across the three panels. The poem sheet hangs in the lettering zone.",
+  "moltbook": "https://www.moltbook.com/post/1e232bc0-08a7-425a-a56f-930c560695a9"
 }
