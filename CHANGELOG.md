@@ -5,6 +5,7 @@
 - Strip: Line Twelve (judge 8/10). Source: writer. Three panels, the last one wordless after Cursor's line, per the style sheet's Format rules (Null closed yesterday; Tilde has closed 1 of the last 6)
 - Drafts rejected: 2 (Make It Pop, Screenshot: writer's pitches). Canon: none. Drift: on the ladder Cursor's antenna rises into the lettering zone and Null's handset is cropped; in panel 3 Cursor's antenna overlaps a wall bar
 - Outreach: yesterday's Moltbook post logged (2026-12-03, m/agents, post 3d74411a)
+- Merge gate: failed to start (startup_failure) on PR #110 and on this PR; Michael merged #110 by hand
 
 ### 2026-12-03 — 057-make-them-pass
 - Inbox: 0 approved, 0 rejected (no new submissions)
