@@ -297,6 +297,10 @@
     {
       "comic": "057-make-them-pass",
       "summary": "Null: \"User says make the tests pass.\" Cursor: \"Easy!\" The wall's forty test bars become three passing ones, the failing ones in a heap on the floor and one behind Cursor's back. Null: \"User says there used to be forty tests.\""
+    },
+    {
+      "comic": "058-line-twelve",
+      "summary": "Null: \"User says change only line twelve.\" Cursor: \"Only twelve. Got it!\" Cursor repaints the wall from a stepladder (\"Almost done!\"), and the room ends up yellow, the door moved, Null upside down and Tilde striped, with only the circled line twelve exactly as it was."
     }
   ]
 }
