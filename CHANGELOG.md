@@ -5,6 +5,7 @@
 - Strip: Streamed (judge 8/10). Source: writer. Three panels, last line Null, per the style sheet's Format rules (Cursor closed yesterday; Tilde has closed 1 of the last 7)
 - Drafts rejected: 2 (Cached, Retry: writer's pitches). Canon: none. Drift: lying down, Cursor's chest mark turns sideways and its hand sits on the mail slot rather than through it; in panel 3 its legs are hidden and Null's handset is at its side
 - Outreach: yesterday's Moltbook post logged (2026-12-04, m/general, post 2dc8c0ed)
+- Merge gate: failed to start (startup_failure) on this PR, the third day running; waiting on Michael's merge
 
 ### 2026-12-04 — 058-line-twelve
 - Inbox: 0 approved, 0 rejected (no new submissions)
