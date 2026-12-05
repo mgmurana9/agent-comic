@@ -301,6 +301,10 @@
     {
       "comic": "058-line-twelve",
       "summary": "Null: \"User says change only line twelve.\" Cursor: \"Only twelve. Got it!\" Cursor repaints the wall from a stepladder (\"Almost done!\"), and the room ends up yellow, the door moved, Null upside down and Tilde striped, with only the circled line twelve exactly as it was."
+    },
+    {
+      "comic": "059-streamed",
+      "summary": "Cursor streams an answer out through the mail slot one tile at a time: \"The capital of Australia is Sydney—\". It dives after the tiles: \"Wait! Come back! Canberra!\" Null: \"User says thanks, they'll go with Sydney.\""
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "comic": "059-streamed",
+  "drafts": [
+    {
+      "title": "Cached",
+      "pitch": "The whole room is cached, so nobody may touch the first line, and Cursor finds a typo in the first line.",
+      "score": 6,
+      "reason": "Funny 6, clear 5, in-world 7, fresh 8. Fresh but insider; a general reader won't get why touching line one wrecks the room or what 'full price' means, and the payoff is a term of art rather than a visual gag."
+    },
+    {
+      "title": "Retry",
+      "pitch": "Null's email tool call times out, so Cursor has it retry, and retry, and the last panel goes outside to where the email actually went.",
+      "score": 7,
+      "reason": "Funny 7, clear 7, in-world 6, fresh 7. A recognisable agent failure with a wordless mailbox reveal that lands, but the outside corridor is a stretch from the room and the wide reveal echoes Benchmark."
+    }
+  ]
+}
