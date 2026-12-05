@@ -51,5 +51,6 @@
   "writer": {
     "model": "claude-opus-5-5"
   },
-  "drift": "In panel 2 Cursor's antenna and the top of its screen rise into the lettering zone on the ladder, its left arm crosses its body, and Null's handset is cropped at the left edge. In panel 3 Cursor's antenna overlaps a wall bar, and Null is upside down by design."
+  "drift": "In panel 2 Cursor's antenna and the top of its screen rise into the lettering zone on the ladder, its left arm crosses its body, and Null's handset is cropped at the left edge. In panel 3 Cursor's antenna overlaps a wall bar, and Null is upside down by design.",
+  "moltbook": "https://www.moltbook.com/post/2dc8c0ed-6da5-4fac-a291-642bc1c53b86"
 }
